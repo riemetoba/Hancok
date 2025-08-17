@@ -66,6 +66,7 @@ p {
   padding: 0 17px;
   font-size: 16px;
   font-weight: 400;
+  transition: 0.8s;
 }
 .menu ul li a:hover {
   color: #ff4655;
@@ -78,6 +79,7 @@ p {
 .social a {
   padding: 0 10px;
   color: #fff;
+  transition: 0.8s;
 }
 .social a:hover {
   color: #ff4655;
@@ -90,7 +92,7 @@ p {
 /* Header Part CSS end */
 /* Banner Part CSS start  */
 #bannerPart {
-  background: url(../images/banner\ 1.png);
+  background: url(../images/banner.png);
   background-repeat: no-repeat;
   background-position: center;
   background-size: cover;
@@ -211,7 +213,7 @@ p {
   font-family: "Barlow Condensed", sans-serif;
   padding: 5px 0;
 }
-.aboutRight .fa-solid {
+.aboutRight .lalala {
   color: #ff4655;
   margin-right: 5px;
 }
@@ -255,8 +257,6 @@ p {
   padding-right: 110px;
   border-top-right-radius: 40px;
   border-bottom-left-radius: 40px;
-  
- 
 }
 
 .aboutBox h4 {
@@ -271,62 +271,776 @@ p {
   padding-top: 35px;
   padding-bottom: 10px;
 }
-
-.aboutBox:hover{
-      box-shadow: 0 4px 20px rgba(250, 3, 3, 0.5);
-
-  
+.aboutBox i {
+  font-size: 12px;
+  color: #ff4655;
+}
+.aboutBox:hover {
+  box-shadow: 0 4px 20px rgba(250, 3, 3, 0.5);
 }
 
 /* About Part CSS end */
 /* Popular Part CSS start  */
-#popularPart{
+#popularPart {
   padding-top: 135px;
   padding-bottom: 90px;
   background: #191919;
 }
 
-.popularFlex{
+.popularFlex {
   display: flex;
   justify-content: space-between;
 }
-.flexLeft{
-  width: 48%;
+.flexLeft {
+  width: 50%;
 }
-.flexRight{
-  width: 48%;
+.flexRight {
+  width: 50%;
+}
+
+.flexRight h4 {
+  font-size: 38px;
+  font-weight: 600;
+  font-family: "Barlow Condensed", sans-serif;
+  line-height: 46px;
+  color: #fff;
+  width: 454px;
+  padding-bottom: 75px;
+  position: relative;
   text-align: right;
-}
-
-.flexRight h4{
-font-size: 38px;
-font-weight: 600;
-font-family: "Barlow Condensed", sans-serif;
-line-height: 46px;
-color: #fff;
-width: 454px;
-padding-bottom: 75px;
-position: relative;
-
-
+  margin-left: auto;
 }
 .flexRight h4::after {
+  position: absolute;
+  height: 4px;
+  width: 120px;
+  content: "";
+  background: #ff4655;
+  right: 111px;
+  bottom: 79px;
+}
+.amniDiv {
+  position: relative;
+}
+.iconsOne {
+  position: absolute;
+  top: 70%;
+  right: 0;
+  color: #fff;
+  font-size: 50px;
+  transition: 0.8s;
+}
+.iconsOne:hover{
+  color: #ff4655;
+}
+.iconsTwo {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  color: #fff;
+  font-size: 50px;
+  transition: 0.8s;
+}
+.iconsTwo:hover{
+  color: #ff4655;
+}
+
+/* Popular Part CSS end */
+
+/* Video Part CSS start  */
+#videoPart {
+  padding-top: 105px;
+  padding-bottom: 95px;
+  background: #121212;
+}
+
+.videoText h4 {
+  font-size: 38px;
+  font-weight: 600;
+  line-height: 56px;
+  color: #fff;
+  width: 445px;
+  font-family: "Oswald", sans-serif;
+  position: relative;
+}
+
+.videoText h4::after {
+  position: absolute;
+  height: 4px;
+  width: 120px;
+  content: "";
+  background: #ff4655;
+  right: 183px;
+  bottom: 9px;
+}
+.teamPhoto {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 50px;
+}
+.divFlexOne {
+  padding: 0 20px;
+}
+.flexParent {
+  display: flex;
+  justify-content: space-between;
+  position: absolute;
+  bottom: 30px;
+  left: 0;
+}
+.divFlexOne h5 {
+  font-size: 22px;
+  font-weight: 600;
+  color: #fff;
+  font-family: "Barlow Condensed", sans-serif;
+}
+
+.divFlexOne h6 {
+  font-size: 16px;
+  font-weight: 300;
+  color: #fff;
+  font-family: "Oswald", sans-serif;
+  padding: 15px 0;
+}
+
+.divFlexTwo {
+  padding-right: 20px;
+}
+.divFlexTwo i {
+  color: #ff4655;
+  font-size: 5px;
+}
+
+.divFlexTwo .fff {
+  padding-right: 20px !important;
+}
+.divFlexTwo h6 {
+  font-family: "Oswald", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  color: #fff;
+}
+
+.teamPhotoOne {
+  position: relative;
+}
+
+.teamPhotoOne:hover {
+  scale: 1.1;
+  transition: 0.8s;
+}
+.teamPhotoTwo:hover {
+  scale: 1.1;
+  transition: 0.8s;
+}
+.teamPhotoThree:hover {
+  scale: 1.1;
+  transition: 0.8s;
+}
+
+.divOne h6 {
+  font-family: "Barlow Condensed", sans-serif;
+  color: #fff;
+  font-size: 25px;
+  font-weight: 500;
+  text-align: center;
+  padding-top: 60px;
+  padding-bottom: 50px;
+  letter-spacing: 9%;
+  line-height: 30px;
+}
+/* Video Part CSS end */
+/* Top Game Part CSS start  */
+#topPart {
+  padding: 90px 0;
+  background: #191919;
+}
+
+.divText h3 {
+  color: #fff;
+  text-align: right;
+  font-family: "Barlow Condensed", sans-serif;
+  font-weight: 600;
+  font-size: 38px;
+  letter-spacing: 7%;
+  margin-left: auto;
+  width: 449px;
+  position: relative;
+  line-height: 46px;
+}
+.divText h3::after {
+  position: absolute;
+  height: 4px;
+  width: 120px;
+  content: "";
+  background: #ff4655;
+  right: 87px;
+  bottom: 9px;
+}
+
+.flexBaba {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 50px;
+}
+.flexAa:hover {
+  scale: 1.1;
+  box-shadow: 0 4px 20px rgba(250, 3, 3, 0.5);
+  transition: 0.8s;
+}
+.flexBb:hover {
+  scale: 1.1;
+  box-shadow: 0 4px 20px rgba(250, 3, 3, 0.5);
+  transition: 0.8s;
+}
+.flexCc:hover {
+  scale: 1.1;
+  box-shadow: 0 4px 20px rgba(250, 3, 3, 0.5);
+  transition: 0.8s;
+}
+.flexDd:hover {
+  scale: 1.1;
+  box-shadow: 0 4px 20px rgba(250, 3, 3, 0.5);
+  transition: 0.8s;
+}
+
+.abar h6 {
+  color: #fff;
+  font-family: "Barlow Condensed", sans-serif;
+  font-weight: 400;
+  font-size: 20px;
+  padding-top: 60px;
+  padding-bottom: 30px;
+}
+
+.divMiniFlex {
+  display: flex;
+  background: #212121;
+  padding: 40px;
+}
+
+.divMiniLeft {
+  width: 60%;
+}
+.divMiniLeft h6 {
+  font-family: "Oswald", sans-serif;
+  color: #ff4655;
+  font-size: 16px;
+  font-weight: 500;
+  letter-spacing: 10%;
+  line-height: 25px;
+  width: 217px;
+}
+.divMiniLeft h3 {
+  font-family: "Barlow Condensed", sans-serif;
+  color: #fff;
+  font-size: 38px;
+  font-weight: 600;
+  width: 580px;
+  padding: 25px 0;
+  line-height: 46px;
+}
+.divMiniLeft p {
+  font-family: "Oswald", sans-serif;
+  color: #666666;
+  font-size: 16px;
+  font-weight: 600;
+  width: 603px;
+  line-height: 24px;
+  padding-bottom: 20px;
+}
+
+.miniBtn a {
+  padding: 15px 25px;
+  background: #121212;
+  color: #fff;
+  font-family: "Oswald", sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  transition: 0.8s;
+}
+.miniBtn a:hover {
+  background: #ff4655;
+  transform: rotateX(360deg);
+}
+
+.divMiniRight {
+  width: 40%;
+}
+
+.divMiniRight img:hover {
+  scale: 1.1;
+  transition: 0.8s;
+}
+/* Top Game Part CSS end */
+/* Accesories Part CSS start  */
+#accesoriesPart {
+  padding-top: 90px;
+  padding-bottom: 85px;
+  background: #121212;
+}
+
+.accesoriesText h3 {
+  color: #fff;
+  font-family: "Oswald", sans-serif;
+  font-size: 38px;
+  font-weight: 600;
+  letter-spacing: 7%;
+  width: 446px;
+  line-height: 56px;
+  position: relative;
+}
+.accesoriesText h3::after {
+  position: absolute;
+  height: 4px;
+  width: 120px;
+  content: "";
+  background: #ff4655;
+  right: 119px;
+  bottom: 10px;
+}
+
+.accflex{
+  display: flex;
+  justify-content: space-between;
+  padding-top: 110px;
+  position: relative;
+}
+.accItem{
+  width: 23%;
+  background: #212121;
+  padding: 35px 30px;
+  align-items: center;
+  
+}
+.accItem h3{
+  color: #fff;
+  font-family: "Oswald", sans-serif;
+  font-size: 40px;
+  font-weight: 500;
+  letter-spacing: 1%;
+  text-align: center;
+  padding-bottom: 20px;
+}
+.accItem h4{
+  color: #fff;
+  font-family: "Oswald", sans-serif;
+  font-size: 25px;
+  font-weight: 600;
+  text-align: center;
+  padding-top: 60px;
+  padding-bottom: 15px;
+}
+.accItem h5{
+  color: #fff;
+  font-family: "Oswald", sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  text-align: center;
+  transition: 0.8s;
+}
+.accItem h5:hover{
+color: #ff4655;
+}
+.chevron a{
+  position: absolute;
+  top: 55%;
+  left: -2%;
+  color: #fff;
+  font-size: 50px;
+  transition: 0.8s;
+}
+.chevron a:hover{
+  color: #ff4655;
+}
+.chevronTwo a:hover{
+  color: #ff4655;
+}
+.chevronTwo a{
+  position: absolute;
+  top: 56%;
+  right: 1%;
+  color: #fff;
+  font-size: 50px;
+  transition: 0.8s;
+}
+/* Accesories Part CSS end */
+/* Meet Part CSS start  */
+#meetPart{
+  padding-top: 110px;
+  padding-bottom: 75px;
+  background: #191919;
+}
+.meetText h3{
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: 38px;
+  font-weight: 600;
+  color: #fff;
+  text-align: right;
+  margin-left: auto;
+  width: 450px;
+  position: relative;
+  line-height: 46px;
+  letter-spacing: 7%;
+}
+.meetText h3::after {
     position: absolute;
     height: 4px;
     width: 120px;
     content: "";
     background: #ff4655;
-    right: 111px;
-    bottom: 79px;
+    right: 91px;
+    bottom: 5px;
 }
-/* Popular Part CSS end */
-/* Header Part CSS start  */
-/* Header Part CSS end */
-/* Header Part CSS start  */
-/* Header Part CSS end */
-/* Header Part CSS start  */
-/* Header Part CSS end */
-/* Header Part CSS start  */
-/* Header Part CSS end */
-/* Header Part CSS start  */
-/* Header Part CSS end */
+.teamFlex{
+  display: flex;
+  justify-content: space-around;
+  padding-top: 50px;
+}
+.flexImg{
+  width: 48%;
+  position: relative;
+  
+}
+.flexImg img{
+  display: block;
+  width: 100%;
+}
+/* Flex one  */
+.abarFlex{
+  visibility: hidden;
+  opacity: 0;
+  transition: 0.8s;
+}
+.yyy{
+  padding: 30px;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  color: #fff;
+  width: 70%;
+  
+}
+.yyy h4{
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: 50px;
+  font-weight: 600;
+  line-height: 36px;
+}
+.yyy p{
+  font-family: "Oswald", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  width: 306px;
+  line-height: 24px;
+  padding: 20px 0;
+}
+
+.yyy a{
+  color: #fff;
+  background: #212121;
+  padding: 15px 25px;
+  font-family: "Oswald", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+}
+.yyy a:hover{
+  background: #ff4655;
+  transition: 0.8s;
+}
+.zzz{
+  position: absolute;
+  bottom: 10%;
+  right: 0;
+  width: 30%;
+}
+.zzz a{
+  color: #fff;
+  font-size: 30px;
+  padding: 0 10px;
+}
+.zzz a:hover{
+  color: #ff4655;
+  transition: 0.8s;
+}
+.imgText h4{
+  padding: 30px;
+  background: rgba(37, 36, 36, 0.295);
+  color: #fff;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+   width: 100%;
+}
+.flexImg:hover .abarFlex{
+  visibility: visible;
+  opacity: 1;
+}
+.flexImg:hover .imgText h4{
+  visibility: hidden;
+  opacity: 0;
+  transition: 0.8s;
+}
+/* Flex two  */
+.abarFlexDui{
+  visibility: hidden;
+  opacity: 0;
+  transition: 0.8s;
+}
+.yyyTwo{
+  padding: 30px;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  color: #fff;
+  width: 70%;
+}
+.yyyTwo h4{
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: 50px;
+  font-weight: 600;
+  line-height: 36px;
+}
+.yyyTwo p{
+  font-family: "Oswald", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  width: 306px;
+  line-height: 24px;
+  padding: 20px 0;
+}
+
+.yyyTwo a{
+  color: #fff;
+  background: #212121;
+  padding: 15px 25px;
+  font-family: "Oswald", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+}
+.yyyTwo a:hover{
+  background: #ff4655;
+  transition: 0.8s;
+}
+.zzzTwo{
+  position: absolute;
+  bottom: 10%;
+  right: 0;
+  width: 30%;
+}
+.zzzTwo a{
+  color: #fff;
+  font-size: 30px;
+  padding: 0 10px;
+}
+.zzzTwo a:hover{
+  color: #ff4655;
+  transition: 0.8s;
+}
+.imgTextTwo{
+  padding: 30px;
+  background: rgba(37, 36, 36, 0.295);
+  color: #fff;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+}
+.flexImg:hover .abarFlexDui{
+  visibility: visible;
+  opacity: 1;
+}
+.flexImg:hover .imgTextTwo{
+  visibility: hidden;
+  opacity: 0;
+}
+/* Flex three four  */
+.teamFlexTwo{
+  display: flex;
+  justify-content: space-around;
+  padding-top: 50px;
+}
+.flexImgTwo{
+  width: 48%;
+  position: relative;
+  
+}
+.flexImgTwo img{
+  display: block;
+  width: 100%;
+}
+/* Flex tHREE  */
+.abarFlexThree{
+  visibility: hidden;
+  opacity: 0;
+  transition: 0.8s;
+}
+.yyyThree{
+  padding: 30px;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  color: #fff;
+  width: 70%;
+  
+}
+.yyyThree h4{
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: 50px;
+  font-weight: 600;
+  line-height: 36px;
+}
+.yyyThree p{
+  font-family: "Oswald", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  width: 306px;
+  line-height: 24px;
+  padding: 20px 0;
+}
+
+.yyyThree a{
+  color: #fff;
+  background: #212121;
+  padding: 15px 25px;
+  font-family: "Oswald", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+}
+.yyyThree a:hover{
+  background: #ff4655;
+  transition: 0.8s;
+}
+.zzzThree{
+  position: absolute;
+  bottom: 10%;
+  right: 0;
+  width: 30%;
+}
+.zzzThree a{
+  color: #fff;
+  font-size: 30px;
+  padding: 0 10px;
+}
+.zzzThree a:hover{
+  color: #ff4655;
+  transition: 0.8s;
+}
+.imgTextThree h4{
+  padding: 30px;
+  background: rgba(37, 36, 36, 0.295);
+  color: #fff;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+   width: 100%;
+}
+.flexImgTwo:hover .abarFlexThree{
+  visibility: visible;
+  opacity: 1;
+}
+.flexImgTwo:hover .imgTextThree h4{
+  visibility: hidden;
+  opacity: 0;
+  transition: 0.8s;
+}
+/* Flex Four  */
+.abarFlexFour{
+  visibility: hidden;
+  opacity: 0;
+  transition: 0.8s;
+}
+.yyyFour{
+  padding: 30px;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  color: #fff;
+  width: 70%;
+}
+.yyyFour h4{
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: 50px;
+  font-weight: 600;
+  line-height: 36px;
+}
+.yyyFour p{
+  font-family: "Oswald", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  width: 306px;
+  line-height: 24px;
+  padding: 20px 0;
+}
+
+.yyyFour a{
+  color: #fff;
+  background: #212121;
+  padding: 15px 25px;
+  font-family: "Oswald", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+}
+.yyyFour a:hover{
+  background: #ff4655;
+  transition: 0.8s;
+}
+.zzzFour{
+  position: absolute;
+  bottom: 10%;
+  right: 0;
+  width: 30%;
+}
+.zzzFour a{
+  color: #fff;
+  font-size: 30px;
+  padding: 0 10px;
+}
+.zzzFour a:hover{
+  color: #ff4655;
+  transition: 0.8s;
+}
+.imgTextFour{
+  padding: 30px;
+  background: rgba(37, 36, 36, 0.295);
+  color: #fff;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+}
+.flexImgTwo:hover .abarFlexFour{
+  visibility: visible;
+  opacity: 1;
+}
+.flexImgTwo:hover .imgTextFour{
+  visibility: hidden;
+  opacity: 0;
+}
+/* Meet Part CSS end */
+/* QnA Part CSS start  */
+#qnaPart{
+  background: #121212;
+  padding-top: 75px;
+  padding-bottom: 170px;
+}
+.qnaTextPart h3{
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: 38px;
+  font-weight: 600;
+  color: #fff;
+  width: 493px;
+  position: relative;
+  line-height: 46px;
+  letter-spacing: 10%;
+}
+.qnaTextPart h3::after {
+    position: absolute;
+    height: 4px;
+    width: 120px;
+    content: "";
+    background: #ff4655;
+    right: 65px;
+    bottom: 5px;
+}
+/* QnA Part CSS end */
